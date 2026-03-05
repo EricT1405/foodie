@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Opening Foodie...</title>
+  <script>
+    const id = new URLSearchParams(window.location.search).get('id');
+    if (id) {
+      window.location.href = 'foodie://recipe/' + id;
+      setTimeout(() => {
+        document.getElementById('msg').innerText =
+          'If the app did not open, make sure Foodie is installed.';
+      }, 2000);
+    }
+  </script>
+</head>
+<body>
+  <p id="msg">Opening recipe in Foodie app...</p>
+</body>
+</html>
